@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+   <script src='script.js'></script>
+</head>
+<body>
+
+ 
+  <div class="arcade-container">
+    <header>
+      <h1 class="title">Jelian's Portfolio</h1>
+      <p class="title-sub"></p>
+
+      <nav class="menu">
+        <button onclick="showSection('about')">About</button>
+        <button onclick="showSection('hobbies')">Hobbies</button>
+        <button onclick="showSection('contact')">Contact</button>
+      </nav>
+    </header>
+
+    <div id="pixel-avatar" class="avatar"></div>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>Hi, I'm Jelian James G. Algara — a kind, helpful, and caring student who loves learning and technology.</p>
+      <p>Visit my favorite website:</p>
+
+      <p>
+ <a href="https://www.instagram.com/" target="_blank" class="glow-link">Instagram</a>
+<div class="social-icons"></div>
+ <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </p>
+
+<button id="show-more-btn" class="more-button">Show Another About Me</button>
+
+  <div id="extra-about" class="extra-about hidden">
+    <h3>About Me (More)</h3>
+    <p>I was born on September 10, 2006 in Dancalan, Negros Occidental.</p>
+    <p>I enjoy creating websites and exploring new things.</p>
+    <p>Family is important to me, especially my mother who inspires me every day.</p>
+  </div>
+    </section>
+
+    <section id="hobbies" class="section hidden">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Coding simple websites</li>
+        <li>Playing mobile games</li>
+        <li>Listening to music</li>
+        <li>Hanging out with friends</li>
+      </ul>
+    </section>
+
+    
+    
+    <section id="contact" class="section hidden">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" />
+        <input type="email" name="email" placeholder="Your Email" />
+        <textarea name="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p class="error-message">Please fill out all fields.</p>
+    </section>
+
+  </div>
+
+  <div id="project-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="project-modal-close" class="close">✖</span>
+      <h2 class="modal-title"></h2>
+      <p class="modal-body"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

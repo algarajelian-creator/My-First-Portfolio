@@ -1,0 +1,206 @@
+body {
+  background: black;
+  color: #0aff0a;
+  font-family: 'Press Start 2P', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.arcade-container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding-top: 20px;
+  transition: transform 0.2s;
+}
+
+.arcade-container.shake {
+  animation: shake 0.2s;
+}
+
+@keyframes shake {
+  0% { transform: translate(0px, 0px); }
+  25% { transform: translate(5px, -5px); }
+  50% { transform: translate(-5px, 5px); }
+  75% { transform: translate(5px, 5px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+.title {
+  font-size: 28px;
+  color: #ff00ea;
+  text-shadow: 0 0 10px #ff00ea, 0 0 20px #ff00ea;
+  margin-bottom: 5px;
+}
+
+.title-sub {
+  color: #0aff0a;
+  font-size: 12px;
+  text-shadow: 0 0 5px #0aff0a;
+  margin-bottom: 15px;
+  display: block;
+}
+
+nav button {
+  background: black;
+  border: 2px solid #0aff0a;
+  padding: 10px 20px;
+  color: #0aff0a;
+  font-size: 14px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #0aff0a;
+  color: black;
+  box-shadow: 0 0 15px #0aff0a;
+}
+
+.section {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px solid #ff00ea;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ff00ea;
+  transition: all 0.3s;
+}
+
+.hidden {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.section.show {
+  display: block;
+  opacity: 1;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  margin: 15px auto;
+  background: url('https://i.imgur.com/4aiV1yQ.png') 0 0 no-repeat;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  color: #ff00ea;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#contact-form input,
+#contact-form textarea {
+  width: 80%;
+  margin: 5px 0;
+  padding: 8px;
+  border: 2px solid #0aff0a;
+  border-radius: 5px;
+  background: black;
+  color: #0aff0a;
+  font-family: 'Press Start 2P', sans-serif;
+  box-sizing: border-box;
+}
+
+#contact-form button {
+  padding: 10px 15px;
+  border: 2px solid #0aff0a;
+  background: black;
+  color: #0aff0a;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#contact-form button:hover {
+  background: #0aff0a;
+  color: black;
+  box-shadow: 0 0 10px #0aff0a;
+}
+
+#contact-form.invalid {
+  animation: shake 0.3s;
+}
+
+.error-message {
+  color: red;
+  margin-top: 5px;
+}
+
+.error-message.hidden {
+  display: none;
+}
+
+.screen-flash {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: #0aff0a;
+  opacity: 0.3;
+  z-index: 999;
+  pointer-events: none;
+  transition: opacity 0.4s ease-out;
+}
+
+.screen-flash.fade {
+  opacity: 0;
+}
+
+#starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: black;
+}
+.instagram-logo {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.insta-icon {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 30% 30%, #fdf497, #fd5949, #d6249f, #285AEB);
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 0 10px #fd5949, 0 0 20px #d6249f;
+  transition: 0.3s;
+}
+
+.insta-icon::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: black;
+}
+.insta-icon::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: black;
+}
+
+.instagram-logo:hover .insta-icon {
+  box-shadow: 0 0 20px #fd5949, 0 0 40px #d6249f;
+  transform: scale(1.1);
+}
